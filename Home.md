@@ -1,0 +1,1 @@
+Peamine raskus oli projektiga algust teha. Kui esimesed read sai kirjutatud, siis läks asi juba libedalt. 
