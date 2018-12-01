@@ -1,1 +1,1 @@
-Peamine raskus oli projektiga algust teha. Kui esimesed read sai kirjutatud, siis läks asi juba libedalt. 
+Projekti autoriteks on Rudolf Stenar Saluoks ja Andres Rõõm. Peamine raskus oli projektiga algust teha. Kui esimesed read sai kirjutatud, siis läks asi juba libedalt. Raske oli ka veebilehe üleslaadimine, mille ajal tekkisid tehnilised probleemid, mistõttu jäime veidi hiljaks.
