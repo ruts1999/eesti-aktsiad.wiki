@@ -9,7 +9,7 @@ Rudolf mõtles välja veebilehe idee, misjärel arendas veebilehe struktuuri ja 
 Andrez võttis seejärel kujunduse enda peale ning lisaks sellele tegeles ka JavaScriptiga. 
 
 Raskused:
-Peamine raskus oli projektiga algust teha. Kui esimesed read sai kirjutatud, siis läks asi juba libedamalt. Raske oli ka veebilehe üleslaadimine, mille ajal tekkisid tehnilised probleemid, mistõttu jäime veidi hiljaks.
+Peamine raskus oli projektiga algust teha. Kui esimesed read sai kirjutatud, siis läks asi juba libedamalt. Raske oli ka veebilehe üleslaadimine, mille ajal tekkisid tehnilised probleemid, mistõttu jäime veidi hiljaks. Windowsis tehes muutus encoding kehvaks ja täpitähed olid krüpteeritud, kuid suutsime sellele probleemi hõlpsasti lahendada
 
 Mida õppisime?
 Esialgu õppisime kasutama Githubi, Command Line-i. Arendamise käigus saime selgeks peamised HTML-i ja CSS-i elemendid ja nende ühendamist JavaScriptiga. Lisaks sellele saime tuttavamaks tekstiredaktor Atomiga.
