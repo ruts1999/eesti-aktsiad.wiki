@@ -6,7 +6,10 @@ Veebilehe Eesti Aktsiad kaudu on inimestel võimalik leida Tallinna börsi suuri
 Ülesanded:
 Rudolf mõtles välja veebilehe idee, misjärel arendas veebilehe struktuuri ja sisu ning tegi veebilehe vahelehtedele esmase disaini.
 
-Andres võttis seejärel kujunduse enda peale ning lisaks sellele tegeles ka JavaScriptiga. 
+Andrez võttis seejärel kujunduse enda peale ning lisaks sellele tegeles ka JavaScriptiga. 
 
 Raskused:
 Peamine raskus oli projektiga algust teha. Kui esimesed read sai kirjutatud, siis läks asi juba libedamalt. Raske oli ka veebilehe üleslaadimine, mille ajal tekkisid tehnilised probleemid, mistõttu jäime veidi hiljaks.
+
+Mida õppisime?
+Esialgu õppisime kasutama Githubi, Command Line-i. Arendamise käigus saime selgeks peamised HTML-i ja CSS-i elemendid ja nende ühendamist JavaScriptiga. Lisaks sellele saime tuttavamaks tekstiredaktor Atomiga.
